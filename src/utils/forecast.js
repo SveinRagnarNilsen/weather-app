@@ -18,7 +18,7 @@ const forecast = (lat, lon , callback) => {
         }   else if(body.error) {
             callback('Unable to find location', undefined)
         } else {
-            callback(undefined,'The current temperature is ' + body.current.temperature + ' and it feels like ' + body.current.feelslike)
+            callback(undefined,'The current temperature is ' + body.current.temperature + ' and it feels like ' + body.current.feelslike + '. The humidity is ' + body.current.humidity)
             //console.log(data.current)
         }
     })

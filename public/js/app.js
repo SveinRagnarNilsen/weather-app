@@ -11,7 +11,7 @@ weatherForm.addEventListener('submit', (e) => {
     const location = search.value
     messageOne.textContent = "Loading...."
     messageTwo.textContent = ""
-    fetch('http://nilsen-server.no/express/weather?address=' + location).then((response) => {
+    fetch('https://nilsen-server.no/express/weather?address=' + location).then((response) => {
         response.json().then((data) => {
             if(data.error) {
                 messageOne.textContent = data.error
